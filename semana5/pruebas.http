@@ -1,0 +1,5 @@
+POST http://localhost:3000/reporte
+
+{
+  "mensaje": "Reporte de prueba enviado por la comunidad"
+}
